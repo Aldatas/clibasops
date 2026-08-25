@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "BYsN8mKwrD4=",
+  "success": true,
+  "projectFilePath": "/home/aldatas/repos/experiments/clibasops/DemoWeb/DemoWeb.csproj",
+  "expectedPackageFiles": [
+    "/home/aldatas/.nuget/packages/microsoft.aspnetcore.app.internal.assets/10.0.11/microsoft.aspnetcore.app.internal.assets.10.0.11.nupkg.sha512"
+  ],
+  "logs": []
+}
